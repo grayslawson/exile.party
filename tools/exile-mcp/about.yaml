@@ -1,0 +1,33 @@
+name: ExileMCP
+headline: Rules-validated PoE 2 crafting math, Trade2 pricing, and PoB2 audits
+  for AI agents
+description: Open-source, ToS-safe MCP server for Path of Exile 2 adding
+  deterministic 1.0 crafting math, live Trade2 comp pricing, headless PoB2
+  audits, and loot filter checks to AI agents.
+url: https://grayslawson.github.io/exile-mcp/
+games:
+  - poe2
+category: crafting
+alsoIn:
+  - build-planning
+  - trade
+  - loot-filters
+tags:
+  - mcp
+  - ai-assistant
+  - probability
+  - price-check
+  - loot-filter
+platforms:
+  - windows
+  - macos
+  - linux
+pricing: free
+openSource: true
+source: https://github.com/grayslawson/exile-mcp
+status: active
+lastVerified: 2026-12-17
+notes: Requires Node 24+ (or Docker) and an MCP client, or runs standalone via
+  CLI and REST.
+screenshots:
+  - overview.png
